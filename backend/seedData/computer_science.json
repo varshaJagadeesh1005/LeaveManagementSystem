@@ -1,0 +1,250 @@
+[
+  {
+    "name": "Dr. M C Padma",
+    "email": "drmcpadma_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Professor"
+  },
+  {
+    "name": "Dr. Vinay S",
+    "email": "drvinays_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Vice Principal & Placement Officer"
+  },
+  {
+    "name": "Dr H.P Mohan Kumar",
+    "email": "drhpmohankumar_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Professor"
+  },
+  {
+    "name": "Dr. Nagarathna",
+    "email": "drnagarathna_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Professor"
+  },
+  {
+    "name": "Dr. Anitha M L",
+    "email": "hod_computer@test.com",
+    "password": "password123",
+    "role": "HOD",
+    "department": "Computer Science",
+    "designation": "Professor and HOD"
+  },
+  {
+    "name": "Prasanna. P",
+    "email": "prasannap_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. Veena M",
+    "email": "drveenam_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. Prasanna Kumar R.S",
+    "email": "drprasannakumar_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Associate professor"
+  },
+  {
+    "name": "Dr. Girish Babu MC",
+    "email": "drgirishbabumc_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. H R DIVAKAR",
+    "email": "drhrdivakar_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. Deepika",
+    "email": "drdeepika_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "S.K Shivashankar",
+    "email": "skshivashankar_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Chaitra.B.P.",
+    "email": "chaitrabp_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Shwetha M K",
+    "email": "shwethamk_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Bhavya.D",
+    "email": "bhavyad_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "C Chethana",
+    "email": "cchethana_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Suraj B S",
+    "email": "surajbs_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Sindhu B S",
+    "email": "sindhubs_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Raghavendra Babu TM",
+    "email": "raghavendrababu_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Promod Kumar B M",
+    "email": "promodkumarbm_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Poojitha N",
+    "email": "poojithan_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "B. J. Srujana",
+    "email": "bjsrujana_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Namratha H T",
+    "email": "namrathaht_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant professor"
+  },
+  {
+    "name": "Thejashwini M",
+    "email": "thejashwinim_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Hemalatha B",
+    "email": "hemalathab_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Sukanya H N",
+    "email": "sukanyahn_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "VedaShree YC",
+    "email": "vedashreeyc_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Manasa S",
+    "email": "manasas_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Megha A",
+    "email": "meghaa_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Kousthubha HR",
+    "email": "kousthubhahr_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Rashmi Y S",
+    "email": "rashmiys_compu@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "designation": "Assistant Professor"
+  }
+]

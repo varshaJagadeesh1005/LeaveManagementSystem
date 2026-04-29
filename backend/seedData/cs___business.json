@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Dr. R Girisha",
+    "email": "drrgirisha_csbus@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "CS & Business",
+    "designation": "Professor"
+  },
+  {
+    "name": "Dr. T.M.Geethanjali",
+    "email": "hod_csbusine@test.com",
+    "password": "password123",
+    "role": "HOD",
+    "department": "CS & Business",
+    "designation": "Associate Professor and Head"
+  },
+  {
+    "name": "Prof. Puttaswamy B S",
+    "email": "profputtaswamyb_csbus@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "CS & Business",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Prof. Shilpa S",
+    "email": "profshilpas_csbus@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "CS & Business",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Prof. Swathy Denesh",
+    "email": "profswathydenes_csbus@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "CS & Business",
+    "designation": "Assistant Professor"
+  }
+]

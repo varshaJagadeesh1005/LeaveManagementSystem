@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Dr.N Jagadeesh",
+    "email": "hod_automobi@test.com",
+    "password": "password123",
+    "role": "HOD",
+    "department": "Automobile Engineering",
+    "designation": "Assoc. Professor & HoD"
+  },
+  {
+    "name": "Srikanth G D",
+    "email": "srikanthgd_autom@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Automobile Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Akshay R N",
+    "email": "akshayrn_autom@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Automobile Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Anand Raj S",
+    "email": "anandrajs_autom@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Automobile Engineering",
+    "designation": "Assistant Professor"
+  }
+]

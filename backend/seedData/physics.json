@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Dr. T S Shashikumar",
+    "email": "hod_physics@test.com",
+    "password": "password123",
+    "role": "HOD",
+    "department": "Physics",
+    "designation": "Assistant Professor & Head"
+  },
+  {
+    "name": "Dr. Thejas Urs G",
+    "email": "drthejasursg_physi@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Physics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. Rajani G",
+    "email": "drrajanig_physi@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Physics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Ms. Apoorva",
+    "email": "msapoorva_physi@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Physics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Ms. Sindhu Shree K R",
+    "email": "mssindhushreekr_physi@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Physics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Mrs. Ramya H R",
+    "email": "mrsramyahr_physi@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Physics",
+    "designation": "Asst. Professor"
+  }
+]

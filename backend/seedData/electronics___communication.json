@@ -1,0 +1,274 @@
+[
+  {
+    "name": "Dr. M SUBRAMANYAM",
+    "email": "drmsubramanyam_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. B S NANDA",
+    "email": "drbsnanda_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Professor"
+  },
+  {
+    "name": "KUMAR N KRISHNAMURTHY",
+    "email": "kumarnkrishnamu_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. M J ANAND",
+    "email": "drmjanand_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. MAHESH GOWDA N M",
+    "email": "drmaheshgowdanm_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. R MANJUNATHA",
+    "email": "drrmanjunatha_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. MAHESH",
+    "email": "hod_electron@test.com",
+    "password": "password123",
+    "role": "HOD",
+    "department": "Electronics & Communication",
+    "designation": "Associate Professor & HoD"
+  },
+  {
+    "name": "YASHWANTH B",
+    "email": "yashwanthb_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. PUNITH KUMAR M B",
+    "email": "drpunithkumarmb_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Professor"
+  },
+  {
+    "name": "Dr. REVANESH M",
+    "email": "drrevaneshm_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. SAHANA RAJ B S",
+    "email": "drsahanarajbs_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. VINAYKUMAR H S",
+    "email": "drvinaykumarhs_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. A N ASHRAYA",
+    "email": "dranashraya_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "NISCHITHA K",
+    "email": "nischithak_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "SANTHOSH BABU K C",
+    "email": "santhoshbabukc_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. NOOR AYESHA",
+    "email": "drnoorayesha_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "VIDYASHREE B P",
+    "email": "vidyashreebp_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. RADHIKA M N",
+    "email": "drradhikamn_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "SUSHMA P S",
+    "email": "sushmaps_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "SPOORTHY M R",
+    "email": "spoorthymr_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "CHAITHRA K",
+    "email": "chaithrak_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "MINUGU B",
+    "email": "minugub_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "SHWETHA S K",
+    "email": "shwethask_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. NIVEDITHA H R",
+    "email": "drnivedithahr_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "SRINATH M S",
+    "email": "srinathms_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "JANARDHANA S Y",
+    "email": "janardhanasy_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "YASHASWINI R",
+    "email": "yashaswinir_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "SUSHMA M.P",
+    "email": "sushmamp_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "DIVYASHREE H S",
+    "email": "divyashreehs_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "VINAYASHREE B S",
+    "email": "vinayashreebs_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "NAVYA SHREE Y V",
+    "email": "navyashreeyv_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "H S YASHVANTH",
+    "email": "hsyashvanth_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "SAFINA TAJ",
+    "email": "safinataj_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "SANATH KUMAR M T",
+    "email": "sanathkumarmt_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electronics & Communication",
+    "designation": "Assistant Professor"
+  }
+]

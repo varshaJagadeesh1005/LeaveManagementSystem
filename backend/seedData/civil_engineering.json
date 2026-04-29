@@ -1,0 +1,178 @@
+[
+  {
+    "name": "Dr. D.S. Sandeep Kumar",
+    "email": "hod_civileng@test.com",
+    "password": "password123",
+    "role": "HOD",
+    "department": "Civil Engineering",
+    "designation": "Associate Professor & HoD"
+  },
+  {
+    "name": "R K Kumara Swamy",
+    "email": "rkkumaraswamy_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. H.C. Chowde gowda",
+    "email": "drhcchowdegowda_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. S. Naveen Kumar",
+    "email": "drsnaveenkumar_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. Shivaraj G Nayak",
+    "email": "drshivarajgnaya_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Pradeep S",
+    "email": "pradeeps_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Akshay V",
+    "email": "akshayv_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. P.S.Lakshmi",
+    "email": "drpslakshmi_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. Poorna Prajna S",
+    "email": "drpoornaprajnas_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "H.R. Shyam Prasad",
+    "email": "hrshyamprasad_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Divyashree M",
+    "email": "divyashreem_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Madhusudhan M S",
+    "email": "madhusudhanms_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Ashwini B",
+    "email": "ashwinib_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Chethana C P",
+    "email": "chethanacp_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Kavya S B",
+    "email": "kavyasb_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Santhosh Kumar C V",
+    "email": "santhoshkumarcv_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Divya P",
+    "email": "divyap_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Kumuda V",
+    "email": "kumudav_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Asharani G S",
+    "email": "asharanigs_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Divyadarshini M",
+    "email": "divyadarshinim_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Kiran Juneja J",
+    "email": "kiranjunejaj_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Anusha G K",
+    "email": "anushagk_civil@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor"
+  }
+]

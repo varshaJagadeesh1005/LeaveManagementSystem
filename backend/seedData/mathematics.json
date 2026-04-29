@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Dr. PUTTASWAMY",
+    "email": "hod_mathemat@test.com",
+    "password": "password123",
+    "role": "HOD",
+    "department": "Mathematics",
+    "designation": "Professor and Head"
+  },
+  {
+    "name": "Dr.PRAKASHA.M.N",
+    "email": "drprakashamn_mathe@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mathematics",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. M. PRASAD",
+    "email": "drmprasad_mathe@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mathematics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. NAYAKA S.R.",
+    "email": "drnayakasr_mathe@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mathematics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "SMT. M.R. HARINI",
+    "email": "smtmrharini_mathe@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mathematics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. JESHMA PRAKRUTHI K. S.",
+    "email": "drjeshmaprakrut_mathe@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mathematics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. G. SHARATH",
+    "email": "drgsharath_mathe@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mathematics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "SMT. SHRUTHI R.",
+    "email": "smtshruthir_mathe@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mathematics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "SMT. VIDYASHREE S.",
+    "email": "smtvidyashrees_mathe@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mathematics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "KUM. VARSHITHA N. N.",
+    "email": "kumvarshithann_mathe@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mathematics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "KUM. POOJA .K. Y.",
+    "email": "kumpoojaky_mathe@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mathematics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "SMT. BINDULAKSHMI K V",
+    "email": "smtbindulakshmi_mathe@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mathematics",
+    "designation": "Assitant professor"
+  },
+  {
+    "name": "KUM. SUNIDHIGOWDA",
+    "email": "kumsunidhigowda_mathe@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mathematics",
+    "designation": "Assitant professor"
+  },
+  {
+    "name": "MR .SHALOM P",
+    "email": "mrshalomp_mathe@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mathematics",
+    "designation": "Assitant professor"
+  },
+  {
+    "name": "SMT. Usha S R",
+    "email": "smtushasr_mathe@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mathematics",
+    "designation": "Assistant Professor"
+  }
+]

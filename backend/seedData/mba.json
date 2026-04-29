@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Dr. Somashekar. P",
+    "email": "drsomashekarp_mba@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "MBA",
+    "designation": "Professor"
+  },
+  {
+    "name": "Dr. Mahesh A S",
+    "email": "drmaheshas_mba@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "MBA",
+    "designation": "Professor"
+  },
+  {
+    "name": "Dr. Aluregowda",
+    "email": "hod_mba@test.com",
+    "password": "password123",
+    "role": "HOD",
+    "department": "MBA",
+    "designation": "Associate Professor & HOD"
+  },
+  {
+    "name": "Dr. A C Kiran Kumar",
+    "email": "drackirankumar_mba@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "MBA",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Prof. Mahendra Kumar B R",
+    "email": "profmahendrakum_mba@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "MBA",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Prof. Mary Soundarya J",
+    "email": "profmarysoundar_mba@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "MBA",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Prof. Madhushree B S",
+    "email": "profmadhushreeb_mba@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "MBA",
+    "designation": "Temporary Assistant Professor"
+  },
+  {
+    "name": "Prof. Sinchana B S",
+    "email": "profsinchanabs_mba@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "MBA",
+    "designation": "Temporary Assistant Professor"
+  },
+  {
+    "name": "Prof. Kampana M",
+    "email": "profkampanam_mba@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "MBA",
+    "designation": "Temporary Assistant Professor"
+  }
+]

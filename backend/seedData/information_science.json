@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Dr.Minavathi",
+    "email": "drminavathi_infor@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Information Science",
+    "designation": "Professor"
+  },
+  {
+    "name": "Dr. M R Suresh",
+    "email": "drmrsuresh_infor@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Information Science",
+    "designation": "Professor"
+  },
+  {
+    "name": "Dr.T.S. Prabhakar",
+    "email": "hod_informat@test.com",
+    "password": "password123",
+    "role": "HOD",
+    "department": "Information Science",
+    "designation": "Associate Professor & HOD"
+  },
+  {
+    "name": "Dr.Bramesh S.M.",
+    "email": "drbrameshsm_infor@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Information Science",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. Rakshith N",
+    "email": "drrakshithn_infor@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Information Science",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Harshith K.S.",
+    "email": "harshithks_infor@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Information Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Ruchitha K.J",
+    "email": "ruchithakj_infor@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Information Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Nandish J",
+    "email": "nandishj_infor@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Information Science",
+    "designation": "Assistant professor"
+  },
+  {
+    "name": "Sushmitha S R",
+    "email": "sushmithasr_infor@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Information Science",
+    "designation": "Assistant Professor"
+  }
+]

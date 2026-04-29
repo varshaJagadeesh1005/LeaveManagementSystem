@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Dr Gopiya Naik S",
+    "email": "drgopiyanaiks_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electrical & Electronics",
+    "designation": "Professor"
+  },
+  {
+    "name": "Dr. Mahesh Kumar K M",
+    "email": "hod_electric@test.com",
+    "password": "password123",
+    "role": "HOD",
+    "department": "Electrical & Electronics",
+    "designation": "Associate Professor (CAS) and HOD"
+  },
+  {
+    "name": "B N Harish",
+    "email": "bnharish_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electrical & Electronics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. D M Srinivasa",
+    "email": "drdmsrinivasa_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electrical & Electronics",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. C Sunil Kumar",
+    "email": "drcsunilkumar_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electrical & Electronics",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Manohara. H.C",
+    "email": "manoharahc_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electrical & Electronics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. Chethan H R",
+    "email": "drchethanhr_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electrical & Electronics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Anusha M K",
+    "email": "anushamk_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electrical & Electronics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Gaana H",
+    "email": "gaanah_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electrical & Electronics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Sushmitha K R",
+    "email": "sushmithakr_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electrical & Electronics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Malashree K K",
+    "email": "malashreekk_elect@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Electrical & Electronics",
+    "designation": "Assistant Professor"
+  }
+]

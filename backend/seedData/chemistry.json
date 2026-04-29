@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Dr. P.A. Prashanth.",
+    "email": "hod_chemistr@test.com",
+    "password": "password123",
+    "role": "HOD",
+    "department": "Chemistry",
+    "designation": "Associate Professor & HOD"
+  },
+  {
+    "name": "Dr. Chandrashekar",
+    "email": "drchandrashekar_chemi@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Chemistry",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. Harsha. M",
+    "email": "drharsham_chemi@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Chemistry",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr.Charan Kumar H C",
+    "email": "drcharankumarhc_chemi@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Chemistry",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Mr. Avinash. S. N",
+    "email": "mravinashsn_chemi@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Chemistry",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Ms. Kavya K M",
+    "email": "mskavyakm_chemi@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Chemistry",
+    "designation": "Assistant Professor"
+  }
+]

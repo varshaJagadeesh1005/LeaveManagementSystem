@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Dr. Umesh D R",
+    "email": "drumeshdr_aiml@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "AI & ML",
+    "designation": "Professor (CAS) & Controller of Examination (COE)"
+  },
+  {
+    "name": "Dr. Mahesh Kaluti",
+    "email": "hod_aiml@test.com",
+    "password": "password123",
+    "role": "HOD",
+    "department": "AI & ML",
+    "designation": "Professor & HoD"
+  },
+  {
+    "name": "Chetan Kumar V",
+    "email": "chetankumarv_aiml@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "AI & ML",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Sindhu. P",
+    "email": "sindhup_aiml@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "AI & ML",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Ashwini M C",
+    "email": "ashwinimc_aiml@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "AI & ML",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "M. S. Shanthi Swaroop",
+    "email": "msshanthiswaroo_aiml@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "AI & ML",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Renuka H R",
+    "email": "renukahr_aiml@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "AI & ML",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "ASHWITHA B.M",
+    "email": "ashwithabm_aiml@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "AI & ML",
+    "designation": "Assistant professor"
+  },
+  {
+    "name": "Pavan Krishna K",
+    "email": "pavankrishnak_aiml@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "AI & ML",
+    "designation": "Assistant Professor"
+  }
+]

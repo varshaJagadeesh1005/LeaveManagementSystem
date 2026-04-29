@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Dr Veena M N",
+    "email": "hod_mca@test.com",
+    "password": "password123",
+    "role": "HOD",
+    "department": "MCA",
+    "designation": "Professor & HOD"
+  },
+  {
+    "name": "Sowmya Shree K.M.",
+    "email": "sowmyashreekm_mca@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "MCA",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "H.L. Shilpa",
+    "email": "hlshilpa_mca@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "MCA",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Bhavya B M",
+    "email": "bhavyabm_mca@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "MCA",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Meghana B S",
+    "email": "meghanabs_mca@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "MCA",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Indra C",
+    "email": "indrac_mca@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "MCA",
+    "designation": "Assistant Professor"
+  }
+]

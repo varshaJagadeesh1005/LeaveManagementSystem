@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Dr. H M Nanjundaswamy",
+    "email": "drhmnanjundaswa_indus@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Industrial & Production",
+    "designation": "Professor"
+  },
+  {
+    "name": "Dr. N L Murali Krishna",
+    "email": "drnlmuralikrish_indus@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Industrial & Production",
+    "designation": "Professor"
+  },
+  {
+    "name": "M A Venugopal",
+    "email": "mavenugopal_indus@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Industrial & Production",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "M. Sreenivasa",
+    "email": "msreenivasa_indus@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Industrial & Production",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. Raghu S",
+    "email": "drraghus_indus@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Industrial & Production",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Sujana N",
+    "email": "sujanan_indus@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Industrial & Production",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Ms Archana G",
+    "email": "msarchanag_indus@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Industrial & Production",
+    "designation": "Assistant Professor"
+  }
+]

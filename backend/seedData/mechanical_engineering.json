@@ -1,0 +1,186 @@
+[
+  {
+    "name": "Dr. S. GHANARAJA",
+    "email": "drsghanaraja_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Professor"
+  },
+  {
+    "name": "Dr. RUDRESH ADDAMANI",
+    "email": "drrudreshaddama_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Professor"
+  },
+  {
+    "name": "Dr. MAHENDRA BABU K J",
+    "email": "drmahendrababuk_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Professor"
+  },
+  {
+    "name": "GANAPATHY BAWGE",
+    "email": "ganapathybawge_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "Dr. SRINIVASA M R",
+    "email": "hod_mechanic@test.com",
+    "password": "password123",
+    "role": "HOD",
+    "department": "Mechanical Engineering",
+    "designation": "Associate Professor and HOD"
+  },
+  {
+    "name": "Dr. S V ANIL KUMAR",
+    "email": "drsvanilkumar_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Associate Professor"
+  },
+  {
+    "name": "V. C .CHANDRA SHEKARA",
+    "email": "vcchandrashekar_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "T M DEVEGOWDA",
+    "email": "tmdevegowda_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. MOHAMMAD RAFI. H. KERUR",
+    "email": "drmohammadrafih_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. SADASHIVA M",
+    "email": "drsadashivam_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. PAVAN K N",
+    "email": "drpavankn_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. GURUPAVAN H R",
+    "email": "drgurupavanhr_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. RUPESH S",
+    "email": "drrupeshs_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. VIKRAM C.K",
+    "email": "drvikramck_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. RAGHAVENDRA S",
+    "email": "drraghavendras_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "SYED IMRAN ALI",
+    "email": "syedimranali_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "SOMASHEKAR B R",
+    "email": "somashekarbr_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "DODDASWAMY V",
+    "email": "doddaswamyv_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "PAVAN KRISHNA K",
+    "email": "pavankrishnak_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. LAKSHMI NARASIMHA MURTHY H.R",
+    "email": "drlakshminarasi_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "AVINASH M",
+    "email": "avinashm_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr.SRIKANTHSHEKAR K C",
+    "email": "drsrikanthsheka_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "ANAND K",
+    "email": "anandk_mecha@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor"
+  }
+]

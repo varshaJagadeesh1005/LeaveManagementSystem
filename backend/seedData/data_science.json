@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Dr. Jayashankara M",
+    "email": "hod_datascie@test.com",
+    "password": "password123",
+    "role": "HOD",
+    "department": "Data Science",
+    "designation": "Associate Professor and Head"
+  },
+  {
+    "name": "Ramya Shree H P",
+    "email": "ramyashreehp_datas@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Data Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Jayashree S P",
+    "email": "jayashreesp_datas@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Data Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Swetha B S",
+    "email": "swethabs_datas@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Data Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Chandan M N",
+    "email": "chandanmn_datas@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Data Science",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Priyadarshini A S",
+    "email": "priyadarshinias_datas@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Data Science",
+    "designation": "Assistant Professor"
+  }
+]

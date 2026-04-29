@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Dr. GURUPAVAN H R",
+    "email": "hod_robotics@test.com",
+    "password": "password123",
+    "role": "HOD",
+    "department": "Robotics",
+    "designation": "Associate Professor & Head of the Department"
+  },
+  {
+    "name": "Dr. C K Vikram",
+    "email": "drckvikram_robot@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Robotics",
+    "designation": "Assistant Professor"
+  },
+  {
+    "name": "Dr. Raghavendra S",
+    "email": "drraghavendras_robot@test.com",
+    "password": "password123",
+    "role": "Faculty",
+    "department": "Robotics",
+    "designation": "Assistant Professor"
+  }
+]
